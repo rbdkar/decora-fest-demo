@@ -1,0 +1,8 @@
+# Referências anteriores (não republicar sem autorização)
+- Touro mecânico: https://www.salaministefano.com/giochi-meccanici/ (referência anterior, não autorizada para republicação)
+- Futebol de sabão: https://www.topbrinquedos.com.br/futebol-de-sabao-18x80m-top-inflavel (referência anterior, não autorizada para republicação)
+- Castelinho: https://ritmodefestas.com.br/brinquedos/inflavel-castelo-pula-pula (referência anterior, não autorizada para republicação)
+- Tobogã gigante: https://creative-chaos-kids-club.square.site/ (referência anterior, não autorizada para republicação)
+- Mini tobogã: https://gangaru.com/inflatable-slides/3257-double-inflatable-slide-in-a-classic-mini-theme.html (referência anterior, não autorizada para republicação)
+- Mini circuito: https://www.fabricabrinkbem.com.br/ (referência anterior, não autorizada para republicação)
+- Cama elástica: https://planetafestainfantil.com.br/cama-elastica (referência anterior, não autorizada para republicação)
